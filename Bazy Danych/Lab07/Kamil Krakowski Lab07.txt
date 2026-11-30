@@ -1,0 +1,3 @@
+Generalnie rozszerzenie polega na dodaniu listy życzeń.
+Dlaczego?? bo pasuje do sklepu
+Dlaczego takie połączenie?? bo mają sens. Mamy 1 listę życzeń na klienta, na liście może być wiele produktów, no i wiele produktów trafia do wielu list
